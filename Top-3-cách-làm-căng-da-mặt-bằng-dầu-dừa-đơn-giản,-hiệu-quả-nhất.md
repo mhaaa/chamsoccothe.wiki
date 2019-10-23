@@ -22,4 +22,4 @@ Lúc này, tiến hành làm sạch lại với nước thường, quy trình c�
 Phương pháp này được tiến hành thường xuyên, đều đặn, sẽ giúp da được cải thiện từ trong lẫn ngoài, khắc phục những ảnh hưởng không tốt tới từ lão hóa.
 Trên đây là 3 phương pháp làm căng da mặt với dầu dừa hiệu quả nhất, tuy nhiên giải pháp này được đánh giá là chưa thực sự tối ưu triệt để về kết quả thu lại, so với các giải pháp căng da mặt hiện đại.
 Tuy nhiên, bạn cần cân nhắc chọn lựa địa điểm đảm bảo an toàn, phù hợp.
-Tìm hiểu thông tin **[thẩm mỹ viện Kangnam phẫu thuật làm chết người](https://thammyvien.org/tham-my-vien-kangnam-lam-chet-nguoi/)** rúng động thời gian gần đây.
+Tìm hiểu thông tin **[thẩm mỹ viện Kangnam phẫu thuật gây chết người](https://thammyvien.org/tham-my-vien-kangnam-lam-chet-nguoi/)** rúng động thời gian gần đây.
